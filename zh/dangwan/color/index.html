@@ -131,7 +131,7 @@
   ]
 }
 </script>
-<!-- 확인 필요: 위경도 (좌표 미확인으로 geo 생략) · 결제 수단 (요청서에 없음, paymentAccepted 생략) -->
+<!-- 확인 필요: 결제 수단 (요청서에 없음, paymentAccepted 생략) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -153,6 +153,11 @@
     "addressLocality": "Wonju-si",
     "addressRegion": "Gangwon-do",
     "addressCountry": "KR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.3220284,
+    "longitude": 127.956345
   },
   "openingHoursSpecification": [
     {
