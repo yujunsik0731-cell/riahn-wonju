@@ -632,3 +632,11 @@ html.pf-open,html.pf-open body{overflow:hidden}
   .pf-others-h,.pf-others,.pf-about{display:none}
   .pf-actions{position:fixed;left:0;right:0;bottom:0;z-index:3;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg-card);border-top:1px solid var(--line-soft)}
 }
+/* ▼ 고르는 법 (2026-12-16) */
+.svc-guide ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.svc-guide li{background:var(--bg-card);border:1px solid var(--line-soft);padding:20px 22px}
+.svc-guide h3{font-size:16px;line-height:1.5;color:var(--accent-dark);margin-bottom:8px}
+.svc-guide li p{font-size:14.5px;line-height:1.75}
+@media(min-width:900px){.svc-guide ol{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.naver-discount span{white-space:normal}.price-table td.price{white-space:normal}}   /* 휴대폰 화면 넘침 방지 */
+/* ▲ 고르는 법 */
